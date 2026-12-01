@@ -10,7 +10,7 @@ OPENAI_API_KEY = st.secrets["openai"]["api_key"]
 
 # Local Key
 EMBEDDING_MODEL = "text-embedding-3-small"
-LLM_MODEL = "gpt-4.1-nano-2025-04-14"
+LLM_MODEL = "gpt-6-luna"
 
 FAISS_DIR = "faiss_nhs_sections"
 DATA_DIR = "data"
